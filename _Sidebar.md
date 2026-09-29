@@ -1,0 +1,26 @@
+[Home](Home)
+
+- [Armor](Armor)
+- [Controls](Controls)
+- [EMC Generation](EMC-Generation)
+- [EMC & Transmutation](EMC-and-Transmutation)
+- [Getting Started](Getting-Started)
+- [Matter](Matter)
+- [Rings & Amulets](Rings-and-Amulets)
+- [Server Configuration](Server-Configuration)
+- [Tools & Weapons](Tools-and-Weapons)
+- [Utilities](Utilities)
+
+## Español
+
+- [es-Home](es-Home)
+- [Armadura](es-Armor)
+- [Controles](es-Controls)
+- [Generación de EMC](es-EMC-Generation)
+- [EMC y transmutación](es-EMC-and-Transmutation)
+- [Primeros pasos](es-Getting-Started)
+- [Materia](es-Matter)
+- [Anillos y amuletos](es-Rings-and-Amulets)
+- [Configuración del servidor](es-Server-Configuration)
+- [Herramientas y armas](es-Tools-and-Weapons)
+- [Utilidades](es-Utilities)
