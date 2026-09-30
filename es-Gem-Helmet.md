@@ -8,7 +8,7 @@ Mientras lo llevas puesto te cura poco a poco, y puede otorgarte Visión nocturn
 
 **Habilidades ocultas**
 - Cura 1 punto de vida (medio corazón) cada 10 segundos.
-- La Visión nocturna dura todo el tiempo que permanezca activada.
+- La Visión nocturna dura todo el tiempo que permanezca activada. Al desactivarla solo se quita la del casco, nunca la de una poción o un faro.
 - Todo el conjunto de Gemas reduce el daño aproximadamente un 63 % y cada pieza bloquea una cantidad fija por golpe.
 - **R** (con la mano vacía y el estado ofensivo activado) invoca un rayo donde miras, hasta a 120 bloques de distancia. Las habilidades ofensivas están desactivadas por defecto.
 

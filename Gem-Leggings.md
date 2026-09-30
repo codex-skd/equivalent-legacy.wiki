@@ -8,7 +8,7 @@ While you sneak they push nearby creatures away from you.
 
 **Hidden abilities**
 - Sneaking repels all nearby entities and projectiles in a small radius (about 3.5 blocks).
-- If you slam down quickly while sneaking, nearby mobs below you take impact damage.
+- If you slam down quickly while sneaking, nearby mobs below you take impact damage. Diving is a fast fall, so the Gem Boots glide will not protect you from it.
 - Sneaking in mid-air adds a small downward push to help you descend quickly.
 - Part of the Gem set, which reduces damage by roughly 63%.
 

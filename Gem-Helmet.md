@@ -8,7 +8,7 @@ While worn it slowly heals you, and it can grant Night Vision. Press **Shift + X
 
 **Hidden abilities**
 - Heals 1 HP (half a heart) every 10 seconds.
-- Night Vision lasts as long as the toggle is on.
+- Night Vision lasts as long as the toggle is on. Turning it off only removes the helmet's own Night Vision, never one from a potion or beacon.
 - The whole Gem set reduces damage by roughly 63% and each piece blocks a flat amount per hit.
 - **R** (with an empty hand and the offensive state on) calls down lightning where you look, up to 120 blocks away. Offensive abilities are disabled by default.
 

@@ -8,7 +8,7 @@ Mientras te agachas, empujan a las criaturas cercanas para alejarlas de ti.
 
 **Habilidades ocultas**
 - Agacharte repele a todas las entidades y proyectiles cercanos en un radio pequeño (unos 3,5 bloques).
-- Si caes en picado mientras estás agachado, las criaturas cercanas que estén debajo de ti reciben daño por impacto.
+- Si caes en picado mientras estás agachado, las criaturas cercanas que estén debajo de ti reciben daño por impacto. El picado es una caída rápida, así que el planeo de las Botas de Gema no te protege de ella.
 - Agacharte en el aire añade un pequeño empuje hacia abajo que te ayuda a descender rápido.
 - Parte del conjunto de Gemas, que reduce el daño aproximadamente un 63 %.
 
