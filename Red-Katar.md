@@ -18,3 +18,6 @@ Press **G** to choose **Slay Hostile** or **Slay All**, **V** to charge and **C*
 Items: equivalent_legacy:rm_katar
 
 Recipes: equivalent_legacy:rm_katar
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

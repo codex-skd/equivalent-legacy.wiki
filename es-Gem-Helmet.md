@@ -17,3 +17,6 @@ Mientras lo llevas puesto te cura poco a poco, y puede otorgarte Visión nocturn
 Items: equivalent_legacy:gem_helmet
 
 Recipes: equivalent_legacy:full_star_gem_helmet
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

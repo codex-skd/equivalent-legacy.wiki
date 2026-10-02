@@ -14,3 +14,6 @@ Each piece works like normal armor but never loses durability. Wearing the whole
 Items: equivalent_legacy:dm_helmet, equivalent_legacy:dm_chestplate, equivalent_legacy:dm_leggings, equivalent_legacy:dm_boots
 
 Recipes: equivalent_legacy:dm_helmet, equivalent_legacy:dm_chestplate, equivalent_legacy:dm_leggings, equivalent_legacy:dm_boots
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

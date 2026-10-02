@@ -40,3 +40,6 @@ Los relés nunca se pasan EMC entre sí, así que pon siempre un colector o un c
 - Aprovecha las caras de objetos de cada máquina: los colectores toman combustible por los lados y expulsan las mejoras por arriba/abajo; los relés toman objetos por los lados y sueltan estrellas llenas por arriba/abajo.
 
 **Ajustes del servidor:** toda la economía de EMC se controla con las opciones `balance.emc.*`.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

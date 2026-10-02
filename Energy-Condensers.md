@@ -35,3 +35,6 @@ An **Energy Condenser** turns junk into one specific item. You tell it what you 
 Items: equivalent_legacy:condenser_mk1, equivalent_legacy:condenser_mk2
 
 Recipes: equivalent_legacy:condenser_mk1, equivalent_legacy:condenser_mk2
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

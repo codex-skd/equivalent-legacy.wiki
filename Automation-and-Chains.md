@@ -40,3 +40,6 @@ Relays never pass EMC to each other, so always put a collector or a consumer bet
 - Use the item sides of each machine: collectors take fuel from the sides and output upgrades from top/bottom; relays take items from the sides and release full stars from top/bottom.
 
 **Server settings:** the whole EMC economy is controlled by the `balance.emc.*` options.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

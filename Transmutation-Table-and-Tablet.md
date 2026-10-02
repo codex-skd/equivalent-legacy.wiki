@@ -32,3 +32,6 @@ The **Transmutation Table** is where you learn items and spend EMC. The **Transm
 Items: equivalent_legacy:transmutation_table, equivalent_legacy:transmutation_tablet
 
 Recipes: equivalent_legacy:transmutation_table, equivalent_legacy:transmutation_tablet
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

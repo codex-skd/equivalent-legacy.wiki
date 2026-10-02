@@ -27,3 +27,6 @@ Como cualquier objeto con un valor de EMC, también se pueden aprender y quemar 
 **Ajustes del servidor:** quemar polvos devuelve el 50% de su EMC por defecto, controlado por `server.difficulty.covalenceLoss`.
 
 Recipes: equivalent_legacy:low_covalence_dust, equivalent_legacy:medium_covalence_dust, equivalent_legacy:high_covalence_dust
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

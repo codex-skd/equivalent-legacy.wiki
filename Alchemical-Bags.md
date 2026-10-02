@@ -21,3 +21,6 @@ Alchemical Bags are portable containers that come in all **16 dye colours**. Eac
 Items: equivalent_legacy:white_alchemical_bag
 
 Recipes: equivalent_legacy:white_alchemical_bag
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

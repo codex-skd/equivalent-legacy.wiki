@@ -21,3 +21,6 @@ Picks, hammers and the Red Morningstar also have modes. Press **G** to cycle **S
 - Charged tools no longer land an extra hit that ignores armor.
 
 **Server settings:** `server.items.disableAllRadiusMining` turns off every area and vein action; `server.items.pickaxeAoeVeinMining` changes right-click from mining a single vein to mining every ore around you. See [Controls](Key-Binds) for the keys.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

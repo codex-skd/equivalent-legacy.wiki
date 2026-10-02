@@ -12,3 +12,6 @@ El **Anillo del Vacío** combina la Banda de Agujero Negro y la Gema de Densidad
 Items: equivalent_legacy:void_ring
 
 Recipes: equivalent_legacy:void_ring
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

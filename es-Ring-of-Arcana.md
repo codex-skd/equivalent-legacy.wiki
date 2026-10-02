@@ -18,3 +18,6 @@ Pulsa **G** para elegir su modo y haz clic derecho para activarlo o desactivarlo
 Items: equivalent_legacy:arcana_ring
 
 Recipes: equivalent_legacy:arcana_ring
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

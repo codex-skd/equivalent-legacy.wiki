@@ -115,3 +115,6 @@ Here are two ready-to-copy configurations. Paste each snippet into the matching 
 ```
 
 The default `balance.collectors.sunOnly = true` already applies, so collectors only work in daylight and there is no need to repeat it.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

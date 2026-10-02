@@ -26,3 +26,6 @@ Equivalent Legacy añade seis atajos de teclado. Todos están en la categoría *
 - Las habilidades ofensivas están desactivadas por defecto; el servidor debe activar `server.difficulty.offensiveAbilities`.
 
 **Ajustes del servidor:** `server.cooldown.player.projectile`, `server.difficulty.offensiveAbilities` y `server.misc.unsafeKeyBinds`.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

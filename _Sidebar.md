@@ -10,6 +10,8 @@
 - [Server Configuration](Server-Configuration)
 - [Tools & Weapons](Tools-and-Weapons)
 - [Utilities](Utilities)
+- [Commands](Commands)
+- [Credits and License](Credits-and-License)
 
 ## Español
 
@@ -24,3 +26,5 @@
 - [Configuración del servidor](es-Server-Configuration)
 - [Herramientas y armas](es-Tools-and-Weapons)
 - [Utilidades](es-Utilities)
+- [Comandos](es-Commands)
+- [Créditos y licencia](es-Credits-and-License)

@@ -32,3 +32,6 @@ La Piedra Filosofal no se consume en estas recetas.
 Items: equivalent_legacy:alchemical_coal, equivalent_legacy:mobius_fuel, equivalent_legacy:aeternalis_fuel
 
 Recipes: equivalent_legacy:alchemical_coal, equivalent_legacy:mobius_fuel, equivalent_legacy:aeternalis_fuel, equivalent_legacy:aeternalis_fuel_block
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

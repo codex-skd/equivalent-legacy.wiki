@@ -33,3 +33,6 @@ Equivalent Legacy adds four **Regalia** slots, also called curio slots, to your 
 - Curio items work automatically; you do not use them from your hands. That also means the **G**, **V**, **C** and **R** keys do not affect them.
 - Some items, like the Archangel's Smite and the Harvest Goddess Band, are not Regalia items and must stay in your hotbar or off-hand.
 - A ring that runs out of EMC switches itself off until you supply more, so keep a charged Klein Star nearby.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

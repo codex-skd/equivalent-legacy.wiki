@@ -21,3 +21,6 @@ Las Bolsas alquímicas son contenedores portátiles que existen en los **16 colo
 Items: equivalent_legacy:white_alchemical_bag
 
 Recipes: equivalent_legacy:white_alchemical_bag
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

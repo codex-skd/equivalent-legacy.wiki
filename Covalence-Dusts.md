@@ -27,3 +27,6 @@ Like any item with an EMC value, they can also be learned and burned in a [Trans
 **Server settings:** burning dusts returns 50% of their EMC by default, controlled by `server.difficulty.covalenceLoss`.
 
 Recipes: equivalent_legacy:low_covalence_dust, equivalent_legacy:medium_covalence_dust, equivalent_legacy:high_covalence_dust
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

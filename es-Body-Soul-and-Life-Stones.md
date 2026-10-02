@@ -19,3 +19,6 @@ Activa cada una con **G**.
 Items: equivalent_legacy:body_stone, equivalent_legacy:soul_stone, equivalent_legacy:life_stone
 
 Recipes: equivalent_legacy:body_stone, equivalent_legacy:soul_stone, equivalent_legacy:life_stone
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

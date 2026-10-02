@@ -27,3 +27,6 @@ EMC is calculated automatically from recipes. You never assign values by hand: i
 - The consume slot also accepts a [Tome of Knowledge](Tome-of-Knowledge), which teaches you everything at once.
 
 **Server settings:** the burn ratio is `server.difficulty.covalenceLoss` (0.5 by default) and the sub-1 rounding is `server.difficulty.covalenceLossRounding`.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

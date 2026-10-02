@@ -23,3 +23,6 @@ The Stellar Condenser is not an item condenser at all. It harvests the **death e
 Items: equivalent_legacy:stellar_condenser
 
 Recipes: equivalent_legacy:stellar_condenser
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

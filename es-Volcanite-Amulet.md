@@ -18,3 +18,6 @@ Haz clic derecho sobre un bloque para colocar lava por 32 EMC, y pulsa **R** par
 Items: equivalent_legacy:volcanite_amulet
 
 Recipes: equivalent_legacy:volcanite_amulet
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

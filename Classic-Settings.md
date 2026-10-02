@@ -76,3 +76,6 @@ A default marked **(changed)** differs from older versions of this mod, so revie
 | `debugLogging` | `false` | Enables more verbose debug logging. |
 | `crafting.craftableTome` | `false` | Enables crafting the Tome of Knowledge. |
 | `crafting.fullKleinStars` | `true` **(changed)** | Requires full Omega [Klein Stars](Klein-Stars) in the Tome of Knowledge and Gem Armor recipes, as EE2 did. |
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

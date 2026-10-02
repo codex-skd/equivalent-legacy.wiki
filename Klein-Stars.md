@@ -30,3 +30,6 @@ The tiers and their capacities:
 Items: equivalent_legacy:klein_star_ein, equivalent_legacy:klein_star_omega
 
 Recipes: equivalent_legacy:klein_star_ein, equivalent_legacy:klein_star_omega
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

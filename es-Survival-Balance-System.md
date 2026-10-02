@@ -105,3 +105,6 @@ Cada clave de abajo tiene además un **valor legado**: el comportamiento que se 
 | `balance.philosophersStone.worldTransmute` | `true` | sí/no | Activa la transmutación de mundo de la Piedra Filosofal. | sí |
 | `balance.philosophersStone.mobRandomizer` | `true` | sí/no | Activa el aleatorizador de mobs de la Piedra Filosofal. | sí |
 | `balance.timeWatch.inventoryBonus` | `16` | `0`-`16` | Ticks de bonus que el Reloj del Tiempo Fluido puede aplicar desde el inventario de un jugador. | `16` |
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

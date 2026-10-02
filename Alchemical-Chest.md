@@ -22,3 +22,6 @@ The Alchemical Chest is a large storage block with **104 slots**. It is the base
 Items: equivalent_legacy:alchemical_chest
 
 Recipes: equivalent_legacy:alchemical_chest
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

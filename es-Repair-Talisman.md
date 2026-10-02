@@ -15,3 +15,6 @@ El **Talismán de Reparación** repara tu equipo poco a poco. Fabrícalo con los
 Items: equivalent_legacy:repair_talisman
 
 Recipes: equivalent_legacy:repair_talisman
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

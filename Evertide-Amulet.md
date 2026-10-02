@@ -18,3 +18,6 @@ Use right-click on a block to place water, and press **R** to fire a water orb.
 Items: equivalent_legacy:evertide_amulet
 
 Recipes: equivalent_legacy:evertide_amulet
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

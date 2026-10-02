@@ -17,3 +17,6 @@ Press **V** to charge, **G** to change the Red Matter Sword's target mode and **
 Items: equivalent_legacy:dm_sword, equivalent_legacy:rm_sword
 
 Recipes: equivalent_legacy:dm_sword, equivalent_legacy:rm_sword
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

@@ -105,3 +105,6 @@ Every key below also has a **legacy value**: the behaviour used when `balance.en
 | `balance.philosophersStone.worldTransmute` | `true` | on/off | Enables the Philosopher's Stone world transmutation. | on |
 | `balance.philosophersStone.mobRandomizer` | `true` | on/off | Enables the Philosopher's Stone mob randomizer. | on |
 | `balance.timeWatch.inventoryBonus` | `16` | `0`-`16` | Bonus ticks the Watch of Flowing Time can apply while in a player's inventory. | `16` |
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

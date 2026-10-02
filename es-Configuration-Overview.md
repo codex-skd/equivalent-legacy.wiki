@@ -30,3 +30,6 @@ Para orientarte:
 - [Sistema de balance de supervivencia](es-Survival-Balance-System) explica cada clave `balance.*` y el valor legado al que recurre.
 - [Ajustes clásicos](es-Classic-Settings) lista las opciones antiguas, anteriores al balance.
 - [Presets listos para usar](es-Ready-Made-Presets) ofrece dos configuraciones para copiar y pegar.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

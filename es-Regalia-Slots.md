@@ -33,3 +33,6 @@ Equivalent Legacy añade cuatro ranuras de **Regalia**, también llamadas ranura
 - Los objetos curio funcionan automáticamente; no se usan desde las manos. Eso también significa que las teclas **G**, **V**, **C** y **R** no les afectan.
 - Algunos objetos, como el Castigo del Arcángel y la Banda de la Diosa de la Cosecha, no son objetos de Regalia y deben permanecer en tu barra rápida o en la mano secundaria.
 - Un anillo que se queda sin EMC se desactiva solo hasta que le proporciones más, así que mantén cerca una Klein Star cargada.
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

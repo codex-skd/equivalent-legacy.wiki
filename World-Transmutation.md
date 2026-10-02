@@ -23,3 +23,6 @@ Many vanilla blocks have a default transformation. A few examples:
 You can browse every possible transformation in JEI or EMI under the **World Transmutation** category.
 
 **Server settings:** an admin can disable world transmutation with `balance.philosophersStone.worldTransmute` (the crafting grid keeps working).
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

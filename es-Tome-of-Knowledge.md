@@ -19,3 +19,6 @@ El Tomo de Conocimiento desbloquea **todo** el conocimiento de transmutación de
 Items: equivalent_legacy:tome
 
 Recipes: equivalent_legacy:tome
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.
