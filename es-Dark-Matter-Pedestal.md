@@ -41,6 +41,3 @@ El Pedestal de Materia Oscura ejecuta por ti el poder pasivo de un objeto, de fo
 Items: equivalent_legacy:dm_pedestal
 
 Recipes: equivalent_legacy:dm_pedestal
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

@@ -22,6 +22,3 @@ La Antorcha de Interdicción aleja a los mobs y a los proyectiles que vuelan en 
 Items: equivalent_legacy:interdiction_torch
 
 Recipes: equivalent_legacy:interdiction_torch
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

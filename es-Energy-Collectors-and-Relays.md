@@ -46,6 +46,3 @@ Los **Relés** también vienen en tres niveles, con búferes y tasas de transfer
 Items: equivalent_legacy:collector_mk1, equivalent_legacy:relay_mk1
 
 Recipes: equivalent_legacy:collector_mk1, equivalent_legacy:collector_mk2, equivalent_legacy:collector_mk3, equivalent_legacy:relay_mk1, equivalent_legacy:relay_mk2, equivalent_legacy:relay_mk3
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

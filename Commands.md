@@ -67,6 +67,3 @@ The early preview registers a smaller set of commands, without permission nodes:
 | `/equivalent_legacy knowledge [player]` | operators | Shows the stored EMC of you or another player. |
 | `/equivalent_legacy transmute <block> <amount>` | level 1 | World-transmutes up to `<amount>` blocks of that type around you. |
 | `/equivalent_legacy reload` | operators | Reloads the mod configuration. |
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

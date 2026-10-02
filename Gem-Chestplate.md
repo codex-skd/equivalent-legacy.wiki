@@ -17,6 +17,3 @@ While worn it slowly feeds you and makes you immune to fire.
 Items: equivalent_legacy:gem_chestplate
 
 Recipes: equivalent_legacy:full_star_gem_chestplate
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

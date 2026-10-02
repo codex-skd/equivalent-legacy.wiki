@@ -17,6 +17,3 @@ The full text is in the `LICENSE` file of the [source repository](https://github
 - **ProjectE Retexture** by [Bbublick](https://github.com/Bbublick): the item and block retextures are based on it.
 
 Equivalent Legacy is not affiliated with or endorsed by the ProjectE or Equivox authors.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

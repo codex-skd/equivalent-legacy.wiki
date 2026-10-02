@@ -67,6 +67,3 @@ La versión preliminar registra un conjunto de comandos más pequeño, sin nodos
 | `/equivalent_legacy knowledge [jugador]` | operadores | Muestra el EMC guardado tuyo o de otro jugador. |
 | `/equivalent_legacy transmute <bloque> <cantidad>` | nivel 1 | Transmuta en el mundo hasta `<cantidad>` bloques de ese tipo a tu alrededor. |
 | `/equivalent_legacy reload` | operadores | Recarga la configuración del mod. |
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

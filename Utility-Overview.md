@@ -16,6 +16,3 @@ Equivalent Legacy has a toolbox of gadgets beyond tools and armor. This category
 <!-- page -->
 
 Most of these items are powered by EMC. Keep a [Klein Star](Klein-Stars) charged so they always have fuel, and remember that many of them are limited by server balance settings described in their own entries.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

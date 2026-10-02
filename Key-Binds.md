@@ -26,6 +26,3 @@ Equivalent Legacy adds six key binds. All of them are in the **Equivalent Legacy
 - Offensive abilities are disabled by default; the server must set `server.difficulty.offensiveAbilities`.
 
 **Server settings:** `server.cooldown.player.projectile`, `server.difficulty.offensiveAbilities` and `server.misc.unsafeKeyBinds`.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

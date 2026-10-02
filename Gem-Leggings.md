@@ -17,6 +17,3 @@ While you sneak they push nearby creatures away from you.
 Items: equivalent_legacy:gem_leggings
 
 Recipes: equivalent_legacy:full_star_gem_leggings
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

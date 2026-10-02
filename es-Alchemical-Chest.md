@@ -22,6 +22,3 @@ El Cofre alquímico es un gran bloque de almacenamiento con **104 ranuras**. Es 
 Items: equivalent_legacy:alchemical_chest
 
 Recipes: equivalent_legacy:alchemical_chest
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

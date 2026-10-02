@@ -26,6 +26,3 @@ Las Varillas zahorí escanean el suelo que tienes delante e informan del valor d
 Items: equivalent_legacy:divining_rod_1, equivalent_legacy:divining_rod_2, equivalent_legacy:divining_rod_3
 
 Recipes: equivalent_legacy:divining_rod_1, equivalent_legacy:divining_rod_2, equivalent_legacy:divining_rod_3
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

@@ -17,6 +17,3 @@ El texto completo está en el fichero `LICENSE` del [repositorio del código](ht
 - **ProjectE Retexture** de [Bbublick](https://github.com/Bbublick): las texturas de objetos y bloques se basan en él.
 
 Equivalent Legacy no está afiliado ni respaldado por los autores de ProjectE ni de Equivox.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

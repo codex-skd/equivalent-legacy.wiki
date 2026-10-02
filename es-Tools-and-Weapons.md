@@ -12,6 +12,3 @@ Entradas de la guía sobre herramientas y armas.
 - [Tijeras de materia](es-Matter-Shears)
 - [Palas de materia](es-Matter-Shovels)
 - [Espadas de materia](es-Matter-Swords)
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

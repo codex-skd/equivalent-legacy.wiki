@@ -9,6 +9,3 @@ Entradas de la guía sobre generación de EMC.
 - [Combustibles y bloques de combustible](es-Fuels-and-Fuel-Blocks)
 - [Klein Stars](es-Klein-Stars)
 - [Condensador estelar](es-Stellar-Condenser)
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

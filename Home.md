@@ -40,6 +40,3 @@ This guide documents the 1.21.1 line. The 26.2 lines share the same items, block
 - [Credits and License](Credits-and-License)
 
 Leer en español: [es-Home](es-Home)
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

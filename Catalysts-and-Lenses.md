@@ -39,6 +39,3 @@ This family of tools carves through terrain. They all cost EMC per block destroy
 Items: equivalent_legacy:destruction_catalyst, equivalent_legacy:catalytic_lens, equivalent_legacy:hyperkinetic_lens
 
 Recipes: equivalent_legacy:destruction_catalyst, equivalent_legacy:hyperkinetic_lens, equivalent_legacy:catalytic_lens
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

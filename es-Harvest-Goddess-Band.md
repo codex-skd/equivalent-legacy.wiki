@@ -18,6 +18,3 @@ Actívala con **G**.
 Items: equivalent_legacy:harvest_goddess_band
 
 Recipes: equivalent_legacy:harvest_goddess_band
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

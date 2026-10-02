@@ -14,6 +14,3 @@ It behaves exactly like Dark Matter Armor but is tougher: the full set reduces i
 Items: equivalent_legacy:rm_helmet, equivalent_legacy:rm_chestplate, equivalent_legacy:rm_leggings, equivalent_legacy:rm_boots
 
 Recipes: equivalent_legacy:rm_helmet, equivalent_legacy:rm_chestplate, equivalent_legacy:rm_leggings, equivalent_legacy:rm_boots
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

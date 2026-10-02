@@ -18,6 +18,3 @@ La Banda de Hierro es un componente de crafteo sencillo: un anillo de hierro alr
 Items: equivalent_legacy:iron_band
 
 Recipes: equivalent_legacy:iron_band
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

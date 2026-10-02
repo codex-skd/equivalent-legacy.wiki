@@ -21,6 +21,3 @@ Los picos, los martillos y el Lucero del Alba Rojo también tienen modos. Pulsa 
 - Las herramientas cargadas ya no asestan un golpe extra que ignora la armadura.
 
 **Ajustes del servidor:** `server.items.disableAllRadiusMining` desactiva todas las acciones de área y de veta; `server.items.pickaxeAoeVeinMining` cambia el clic derecho de minar una sola veta a minar todos los minerales a tu alrededor. Consulta [Controles](es-Key-Binds) para las teclas.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

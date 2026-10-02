@@ -26,6 +26,3 @@ Los explosivos Nova son detonaciones enormes y limpias que recogen todos los obj
 Items: equivalent_legacy:nova_catalyst, equivalent_legacy:nova_cataclysm
 
 Recipes: equivalent_legacy:nova_catalyst, equivalent_legacy:nova_cataclysm
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

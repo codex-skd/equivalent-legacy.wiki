@@ -27,6 +27,3 @@ Las **Klein Stars** actúan como baterías de EMC portátiles. Lleva una encima 
 - La ranura de consumo también acepta un [Tomo de Conocimiento](es-Tome-of-Knowledge), que te enseña todo de una vez.
 
 **Ajustes del servidor:** la proporción de quema es `server.difficulty.covalenceLoss` (0.5 por defecto) y el redondeo por debajo de 1 es `server.difficulty.covalenceLossRounding`.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

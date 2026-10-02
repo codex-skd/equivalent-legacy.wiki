@@ -19,6 +19,3 @@ Este objeto está **desactivado por defecto** en esta versión. Un administrador
 Items: equivalent_legacy:watch_of_flowing_time
 
 Recipes: equivalent_legacy:watch_of_flowing_time
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

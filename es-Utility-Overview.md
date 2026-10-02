@@ -16,6 +16,3 @@ Equivalent Legacy tiene una caja de herramientas de artilugios más allá de las
 <!-- page -->
 
 La mayoría de estos objetos funcionan con EMC. Mantén una [Klein Star](es-Klein-Stars) cargada para que siempre tengan combustible, y recuerda que muchos de ellos están limitados por los ajustes de equilibrio del servidor descritos en sus propias entradas.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

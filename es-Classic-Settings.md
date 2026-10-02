@@ -76,6 +76,3 @@ Un valor por defecto marcado como **(cambiado)** difiere del de versiones anteri
 | `debugLogging` | `false` | Activa un registro de depuración más detallado. |
 | `crafting.craftableTome` | `false` | Permite fabricar el Tomo del Conocimiento. |
 | `crafting.fullKleinStars` | `true` **(cambiado)** | Exige [Klein Stars](es-Klein-Stars) Omega completas en las recetas del Tomo del Conocimiento y de la armadura de gema, como hacía EE2. |
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

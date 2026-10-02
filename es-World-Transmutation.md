@@ -23,6 +23,3 @@ Muchos bloques vanilla tienen una transformación por defecto. Algunos ejemplos:
 Puedes consultar todas las transformaciones posibles en JEI o EMI dentro de la categoría **Transmutación del mundo**.
 
 **Ajustes del servidor:** un administrador puede desactivar la transmutación del mundo con `balance.philosophersStone.worldTransmute` (la cuadrícula de crafteo sigue funcionando).
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

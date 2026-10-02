@@ -18,6 +18,3 @@ Press **G** to change mode, **V** to charge and **C** for its extra function.
 Items: equivalent_legacy:rm_morning_star
 
 Recipes: equivalent_legacy:rm_morning_star
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

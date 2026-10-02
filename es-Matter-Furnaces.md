@@ -28,6 +28,3 @@ Los Hornos de materia funden mucho más rápido que un horno vanilla e incluso p
 Items: equivalent_legacy:dm_furnace, equivalent_legacy:rm_furnace
 
 Recipes: equivalent_legacy:dm_furnace, equivalent_legacy:rm_furnace
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

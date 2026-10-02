@@ -19,6 +19,3 @@ Toggle it with **G** (or right-click for the same effect) and fire a fireball wi
 Items: equivalent_legacy:ignition_ring
 
 Recipes: equivalent_legacy:ignition_ring
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

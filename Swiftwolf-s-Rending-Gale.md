@@ -18,6 +18,3 @@ Right-click cycles it between **Off** and **Shield**; press **R** to hurl a ligh
 Items: equivalent_legacy:swiftwolf_rending_gale
 
 Recipes: equivalent_legacy:swiftwolf_rending_gale
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

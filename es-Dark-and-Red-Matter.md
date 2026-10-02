@@ -25,6 +25,3 @@ Los **Bloques de materia** son bloques de construcción. Son extremadamente resi
 Items: equivalent_legacy:dark_matter, equivalent_legacy:red_matter, equivalent_legacy:dark_matter_block, equivalent_legacy:red_matter_block
 
 Recipes: equivalent_legacy:dark_matter, equivalent_legacy:red_matter, equivalent_legacy:dark_matter_block, equivalent_legacy:red_matter_block
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

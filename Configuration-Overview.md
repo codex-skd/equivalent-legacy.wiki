@@ -30,6 +30,3 @@ To find your way around:
 - [Survival Balance System](Survival-Balance-System) explains every `balance.*` key and the legacy value it falls back to.
 - [Classic Settings](Classic-Settings) lists the older, pre-existing options.
 - [Ready-Made Presets](Ready-Made-Presets) offers two copy-and-paste configurations.
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.

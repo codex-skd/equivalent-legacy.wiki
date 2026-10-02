@@ -16,6 +16,3 @@ Actívalo con **G**; pulsa **V** para cargarlo y haz clic derecho para congelar 
 Items: equivalent_legacy:zero_ring
 
 Recipes: equivalent_legacy:zero_ring
-
----
-Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.
