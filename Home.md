@@ -9,8 +9,8 @@ Issues: <https://github.com/codex-skd/equivalent-legacy/issues>
 
 | Minecraft | Loader | Equivalent Legacy | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 1.1.2 | `minecraft/1.21.1/neoforge-21.1.249/main` |
-| 26.2 | NeoForge 26.2.0.57 | 1.6.6 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 1.21.1 | NeoForge 21.1.249 | 1.1.9 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 26.2 | NeoForge 26.2.0.57 | 1.7.3 | `minecraft/26.2/neoforge-26.2.0.57/main` |
 | 26.2 | NeoForge 26.2.0.45-beta | 1.5.3 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
 | 26.2 | NeoForge 26.2.0.37-beta | 1.4.3 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
 | 26.2 | NeoForge 26.2.0.32-beta | 1.2.0-beta.9 | `minecraft/26.2/neoforge-26.2.0.32-beta/main` |
@@ -40,3 +40,6 @@ This guide documents the 1.21.1 line. The 26.2 lines share the same items, block
 - [Credits and License](Credits-and-License)
 
 Leer en español: [es-Home](es-Home)
+
+---
+Equivalent Legacy is a fork of [Equivox](https://github.com/Yaskulsky/projecte-26-port) by Yaskulsky, itself based on the MIT-licensed [ProjectE](https://github.com/sinkillerj/ProjectE). Not affiliated with or endorsed by the ProjectE authors.
