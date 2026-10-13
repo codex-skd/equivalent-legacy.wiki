@@ -9,7 +9,7 @@ Issues: <https://github.com/codex-skd/equivalent-legacy/issues>
 
 | Minecraft | Loader | Equivalent Legacy | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 1.1.9 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.2.0 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 | 26.2 | NeoForge 26.2.0.57 | 1.7.3 | `minecraft/26.2/neoforge-26.2.0.57/main` |
 | 26.2 | NeoForge 26.2.0.45-beta | 1.5.3 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
 | 26.2 | NeoForge 26.2.0.37-beta | 1.4.3 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
