@@ -11,6 +11,7 @@ Incidencias: <https://github.com/codex-skd/equivalent-legacy/issues>
 | --- | --- | --- | --- |
 | 1.21.1 | NeoForge 21.1.259 | 1.3.5 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 | 26.2 | NeoForge 26.2.0.57 | 1.8.0 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 26.1.2 | NeoForge 26.1.2.122 | 0.0.0-beta.1 | `minecraft/26.1.2/neoforge-26.1.2.122/main` |
 | 26.2 | NeoForge 26.2.0.45-beta | 1.5.3 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
 | 26.2 | NeoForge 26.2.0.37-beta | 1.4.3 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
 | 26.2 | NeoForge 26.2.0.32-beta | 1.2.0-beta.9 | `minecraft/26.2/neoforge-26.2.0.32-beta/main` |
