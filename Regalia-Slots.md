@@ -1,11 +1,12 @@
 # Regalia Slots
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) and 0.0.0-beta.34+ (26.3) (NeoForge).
 
 Equivalent Legacy adds four **Regalia** slots, also called curio slots, to your character. They sit next to your armor and are opened from your inventory screen. Items in these slots tick passively, so they keep working while both of your hands are free.
 
 **Belt**
 - Repair Talisman
+- Advanced Repair Talisman
 - Watch of Flowing Time (fits here, but it does not tick in this slot)
 
 **Klein Star**

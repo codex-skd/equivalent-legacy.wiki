@@ -1,6 +1,6 @@
 # Survival Balance System
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) and 0.0.0-beta.34+ (26.3) (NeoForge).
 
 The `[balance]` section of `server.toml` controls the survival balance system added by Equivalent Legacy. It is enabled by default and gives server admins and modpack makers fine control over how generous the mod is.
 
@@ -18,12 +18,12 @@ Every key below also has a **legacy value**: the behaviour used when `balance.en
 
 <!-- page -->
 
-**Repair.** The [Talisman of Repair](Repair-Talisman) can be limited so that it charges EMC for every point of durability it restores, and it can be told which containers and slots to search.
+**Repair.** The [Repair Talisman](Repair-Talisman) is free but slow, while the [Advanced Repair Talisman](Advanced-Repair-Talisman) runs at full speed and charges a fixed 4 EMC per durability point. These options control whether repairing is allowed and which containers and slots are searched.
 
 | Key | Default | Range | What it does | Legacy |
 | --- | --- | --- | --- | --- |
-| `balance.repair.enabled` | `true` | on/off | Lets the Talisman of Repair repair items. | on |
-| `balance.repair.emcPerRepair` | `4` | `0`-`Long.MAX` | EMC charged per point of durability repaired; `0` is free. | `0` (free) |
+| `balance.repair.enabled` | `true` | on/off | Lets the Repair Talismans repair items. | on |
+| `balance.repair.advancedConsumesEmc` | `true` | on/off | The Advanced Repair Talisman charges a fixed 4 EMC per point; `off` makes it free. | off (basic is always free) |
 | `balance.repair.includeCurios` | `true` | on/off | Also repairs items equipped in Curios/Regalia slots. | on |
 | `balance.repair.includeAlchStorage` | `true` | on/off | Also repairs items inside alchemical bags and chests. | on |
 
@@ -38,7 +38,7 @@ Every key below also has a **legacy value**: the behaviour used when `balance.en
 | `balance.autoSurvival.emcPerFeed` | `256` | `0`-`Long.MAX` | EMC charged for each automatic feed. | `64` |
 | `balance.autoSurvival.healAmount` | `1.0` | `0.0`-`20.0` | Health restored by each automatic heal. | `2.0` |
 | `balance.autoSurvival.feedAmount` | `1` | `0`-`20` | Food restored by each automatic feed. | `2` |
-| `balance.autoSurvival.requireCurio` | `true` | on/off | Auto survival items (and the Repair Talisman) only work from a Regalia slot. | off |
+| `balance.autoSurvival.requireCurio` | `true` | on/off | Auto survival items (and the Repair Talismans) only work from a Regalia slot. | off |
 
 <!-- page -->
 

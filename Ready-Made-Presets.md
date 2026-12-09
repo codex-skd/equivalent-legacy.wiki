@@ -1,6 +1,6 @@
 # Ready-Made Presets
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) and 0.0.0-beta.34+ (26.3) (NeoForge).
 
 Here are two ready-to-copy configurations. Paste each snippet into the matching file, then restart the server or the world so the new values are read.
 
@@ -62,7 +62,7 @@ Here are two ready-to-copy configurations. Paste each snippet into the matching 
 	dimensionBlacklist = ["minecraft:the_nether", "minecraft:the_end"]
 
 [balance.repair]
-	emcPerRepair = 16
+	advancedConsumesEmc = true
 	includeCurios = false
 	includeAlchStorage = false
 

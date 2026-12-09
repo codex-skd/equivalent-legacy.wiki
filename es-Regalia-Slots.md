@@ -1,11 +1,12 @@
 # Ranuras de Regalia
 
-> Aplica a Equivalent Legacy 1.1.0+ para Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) and 0.0.0-beta.34+ (26.3) (NeoForge).
 
 Equivalent Legacy añade cuatro ranuras de **Regalia**, también llamadas ranuras de curio, a tu personaje. Están junto a tu armadura y se abren desde la pantalla de tu inventario. Los objetos de estas ranuras se activan de forma pasiva, así que siguen funcionando mientras tienes las dos manos libres.
 
 **Cinturón**
 - Talismán de Reparación
+- Talismán de Reparación Avanzado
 - Reloj del Tiempo Fluyente (encaja aquí, pero no se activa en esta ranura)
 
 **Klein Star**

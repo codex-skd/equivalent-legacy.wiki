@@ -1,6 +1,6 @@
 # Covalence Dusts
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) and 0.0.0-beta.34+ (26.3) (NeoForge).
 
 Covalence Dusts are cheap crafting materials that open the door to the mod's storage and travel items. There are three grades: Low, Medium and High.
 
@@ -15,7 +15,7 @@ Covalence Dusts are cheap crafting materials that open the door to the mod's sto
 They are used in:
 
 - The [Alchemical Chest](Alchemical-Chest) and every [Alchemical Bag](Alchemical-Bags).
-- The Repair Talisman and several other utility items.
+- The Repair Talismans (basic and advanced) and several other utility items.
 
 Like any item with an EMC value, they can also be learned and burned in a [Transmutation Table](Transmutation-Table-and-Tablet) if you have spares.
 

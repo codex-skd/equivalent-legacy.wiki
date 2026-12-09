@@ -1,6 +1,6 @@
 # Ajustes clásicos
 
-> Aplica a Equivalent Legacy 1.1.0+ para Minecraft 1.21.1 (NeoForge).
+> Aplica a Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) y 0.0.0-beta.34+ (26.3) (NeoForge).
 
 Estas opciones existían antes del sistema de balance de supervivencia y siguen funcionando por su cuenta. Están en `server.toml` (objetos, dificultad, efectos, enfriamientos y varios), excepto las claves de crafting común, que están en `common.toml`. **No** se ven afectadas por `balance.enabled`.
 
@@ -41,17 +41,18 @@ Un valor por defecto marcado como **(cambiado)** difiere del de versiones anteri
 
 <!-- page -->
 
-**Enfriamientos** *(cambiados)*. Todos los valores están en ticks, así que `20` es un segundo. `-1` desactiva la funcionalidad y `0` permite la acción cada tick, lo que puede perjudicar tus TPS si se usa en funciones automáticas. Los enfriamientos del pedestal se **duplicaron** respecto a versiones anteriores; los del jugador ahora son de diez segundos para reparar, curar y alimentar.
+**Enfriamientos** *(cambiados)*. Todos los valores están en ticks, así que `20` es un segundo. `-1` desactiva la funcionalidad y `0` permite la acción cada tick, lo que puede perjudicar tus TPS si se usa en funciones automáticas. Los enfriamientos del pedestal se **duplicaron** respecto a versiones anteriores; los del jugador ahora son de diez segundos para el Talismán de Reparación Avanzado, curar y alimentar, mientras que el Talismán de Reparación básico usa su propio enfriamiento más lento.
 
 | Clave de pedestal | Defecto | Qué hace |
 | --- | --- | --- |
 | `cooldown.pedestal.archangel` | `80` | Retardo entre flechas del Archangel Smite. |
+| `cooldown.pedestal.basicRepair` | `80` | Retardo entre intentos del Talismán de Reparación básico. |
 | `cooldown.pedestal.body` | `20` | Retardo entre curaciones de la Body Stone. |
 | `cooldown.pedestal.evertide` | `40` | Retardo entre intentos del Amuleto Evertide de hacer llover. |
 | `cooldown.pedestal.harvest` | `20` | Retardo entre crecimiento y cosecha de la diosa de la cosecha. |
 | `cooldown.pedestal.ignition` | `80` | Retardo entre intentos del anillo de ignición de prender fuego a entidades. |
 | `cooldown.pedestal.life` | `10` | Retardo entre curaciones de comida y hambre de la Life Stone. |
-| `cooldown.pedestal.repair` | `40` | Retardo entre intentos del Talismán de Reparación. |
+| `cooldown.pedestal.repair` | `40` | Retardo entre intentos del Talismán de Reparación Avanzado. |
 | `cooldown.pedestal.swrg` | `140` | Retardo entre intentos del SWRG de castigar mobs. |
 | `cooldown.pedestal.soul` | `20` | Retardo entre curaciones de la Soul Stone. |
 | `cooldown.pedestal.volcanite` | `40` | Retardo entre intentos del Amuleto Volcanite de parar la lluvia. |
@@ -61,7 +62,8 @@ Un valor por defecto marcado como **(cambiado)** difiere del de versiones anteri
 | --- | --- | --- |
 | `cooldown.player.projectile` | `20` | Enfriamiento al disparar proyectiles. |
 | `cooldown.player.gemChest` | `0` | Enfriamiento de la explosión del peto de gema. |
-| `cooldown.player.repair` | `200` | Retardo entre intentos del Talismán de Reparación desde el inventario. |
+| `cooldown.player.repair` | `200` | Retardo entre intentos del Talismán de Reparación Avanzado desde el inventario. |
+| `cooldown.player.basicRepair` | `400` | Retardo entre intentos del Talismán de Reparación básico desde el inventario (máximo `600`). |
 | `cooldown.player.heal` | `200` | Retardo entre intentos de curación desde el inventario (Soul Stone, Life Stone, casco de gema). |
 | `cooldown.player.feed` | `200` | Retardo entre intentos de alimentación desde el inventario (Body Stone, Life Stone, casco de gema). |
 

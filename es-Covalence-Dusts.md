@@ -1,6 +1,6 @@
 # Polvos de covalencia
 
-> Aplica a Equivalent Legacy 1.1.0+ para Minecraft 1.21.1 (NeoForge).
+> Aplica a Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) y 0.0.0-beta.34+ (26.3) (NeoForge).
 
 Los Polvos de covalencia son materiales de crafteo baratos que abren la puerta a los objetos de almacenamiento y viaje del mod. Hay tres grados: Bajo, Medio y Alto.
 
@@ -15,7 +15,7 @@ Los Polvos de covalencia son materiales de crafteo baratos que abren la puerta a
 Se usan en:
 
 - El [Cofre Alquímico](es-Alchemical-Chest) y todas las [Bolsas Alquímicas](es-Alchemical-Bags).
-- El Talismán de Reparación y varios otros objetos de utilidad.
+- Los Talismanes de Reparación (básico y avanzado) y varios otros objetos de utilidad.
 
 Como cualquier objeto con un valor de EMC, también se pueden aprender y quemar en una [Mesa de Transmutación](es-Transmutation-Table-and-Tablet) si te sobran.
 

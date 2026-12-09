@@ -1,6 +1,6 @@
 # Dark Matter Pedestal
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) and 0.0.0-beta.34+ (26.3) (NeoForge).
 
 The Dark Matter Pedestal runs one item's passive power for you, automatically, in a 4-block radius. Put a ring, amulet or stone on it, switch it on, and it keeps working without you holding it.
 
@@ -22,7 +22,8 @@ The Dark Matter Pedestal runs one item's passive power for you, automatically, i
 - **Evertide Amulet** starts rain, **Volcanite Amulet** stops it.
 - **Harvest Goddess Band** grows and harvests crops.
 - **Ignition Ring** sets mobs on fire; **Zero Ring** freezes the area and puts out fires.
-- **Repair Talisman** repairs nearby players' items.
+- **Repair Talisman** repairs nearby players' items for free, one point every 4 seconds by default.
+- **Advanced Repair Talisman** repairs nearby players' items every 2 seconds by default, charging each player 4 EMC per point.
 - **Swiftwolf's Rending Gale** calls lightning on mobs.
 - **Black Hole Band** and **Void Ring** pull in item drops and dump them into adjacent inventories.
 - **Mind Stone** absorbs nearby experience orbs.

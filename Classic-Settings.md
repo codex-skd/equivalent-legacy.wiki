@@ -1,6 +1,6 @@
 # Classic Settings
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) and 0.0.0-beta.34+ (26.3) (NeoForge).
 
 These options existed before the survival balance system and still work on their own. They live in `server.toml` (items, difficulty, effects, cooldowns and misc), except the common crafting keys, which live in `common.toml`. They are **not** affected by `balance.enabled`.
 
@@ -41,17 +41,18 @@ A default marked **(changed)** differs from older versions of this mod, so revie
 
 <!-- page -->
 
-**Cooldowns** *(changed)*. All values are in ticks, so `20` is one second. `-1` disables the functionality and `0` allows the action every tick, which can hurt your TPS if used on automatic features. The pedestal cooldowns were **doubled** compared to older versions; the player cooldowns are now ten seconds for repair, heal and feed.
+**Cooldowns** *(changed)*. All values are in ticks, so `20` is one second. `-1` disables the functionality and `0` allows the action every tick, which can hurt your TPS if used on automatic features. The pedestal cooldowns were **doubled** compared to older versions; the player cooldowns are now ten seconds for the Advanced Repair Talisman, heal and feed, while the basic Repair Talisman uses its own slower cooldown.
 
 | Pedestal key | Default | What it does |
 | --- | --- | --- |
 | `cooldown.pedestal.archangel` | `80` | Delay between Archangel Smite arrows. |
+| `cooldown.pedestal.basicRepair` | `80` | Delay between basic Repair Talisman attempts. |
 | `cooldown.pedestal.body` | `20` | Delay between Body Stone heals. |
 | `cooldown.pedestal.evertide` | `40` | Delay between Evertide Amulet attempts to start rain. |
 | `cooldown.pedestal.harvest` | `20` | Delay between Harvest Goddess growth and harvest. |
 | `cooldown.pedestal.ignition` | `80` | Delay between Ignition Ring attempts to set entities on fire. |
 | `cooldown.pedestal.life` | `10` | Delay between Life Stone food and hunger heals. |
-| `cooldown.pedestal.repair` | `40` | Delay between Talisman of Repair attempts. |
+| `cooldown.pedestal.repair` | `40` | Delay between Advanced Repair Talisman attempts. |
 | `cooldown.pedestal.swrg` | `140` | Delay between SWRG attempts to smite mobs. |
 | `cooldown.pedestal.soul` | `20` | Delay between Soul Stone heals. |
 | `cooldown.pedestal.volcanite` | `40` | Delay between Volcanite Amulet attempts to stop rain. |
@@ -61,7 +62,8 @@ A default marked **(changed)** differs from older versions of this mod, so revie
 | --- | --- | --- |
 | `cooldown.player.projectile` | `20` | Cooldown for firing projectiles. |
 | `cooldown.player.gemChest` | `0` | Cooldown for the Gem Chestplate explosion. |
-| `cooldown.player.repair` | `200` | Delay between Talisman of Repair attempts from the inventory. |
+| `cooldown.player.repair` | `200` | Delay between Advanced Repair Talisman attempts from the inventory. |
+| `cooldown.player.basicRepair` | `400` | Delay between basic Repair Talisman attempts from the inventory (maximum `600`). |
 | `cooldown.player.heal` | `200` | Delay between heal attempts from the inventory (Soul Stone, Life Stone, Gem Helmet). |
 | `cooldown.player.feed` | `200` | Delay between feed attempts from the inventory (Body Stone, Life Stone, Gem Helmet). |
 

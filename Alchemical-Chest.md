@@ -1,6 +1,6 @@
 # Alchemical Chest
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Aplica a Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) y 0.0.0-beta.34+ (26.3) (NeoForge).
 
 The Alchemical Chest is a large storage block with **104 slots**. It is the base for the [Alchemical Bags](Alchemical-Bags) and the [Energy Condenser](Energy-Condensers).
 
@@ -12,7 +12,8 @@ The Alchemical Chest is a large storage block with **104 slots**. It is the base
 
 **Hidden abilities**
 
-- The chest ticks the special items stored inside it. A Repair Talisman, a Black Hole Band or a [Gem of Eternal Density](Gem-of-Eternal-Density) works while sitting in the chest.
+- The chest ticks the special items stored inside it. A Repair Talisman, an Advanced Repair Talisman, a Black Hole Band or a [Gem of Eternal Density](Gem-of-Eternal-Density) works while sitting in the chest.
+- Inside the chest the Advanced Repair Talisman repairs for free, because there is no player to charge.
 - Opening it angers nearby Piglins, just like a vanilla chest.
 - It holds a small EMC buffer, which lets certain items use it as a target.
 - It can be waterlogged and does not need to face any particular way.

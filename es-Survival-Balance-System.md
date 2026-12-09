@@ -1,6 +1,6 @@
 # Sistema de balance de supervivencia
 
-> Aplica a Equivalent Legacy 1.1.0+ para Minecraft 1.21.1 (NeoForge).
+> Aplica a Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) y 0.0.0-beta.34+ (26.3) (NeoForge).
 
 La sección `[balance]` de `server.toml` controla el sistema de balance de supervivencia que añade Equivalent Legacy. Está activado por defecto y da a los administradores de servidor y a los creadores de modpacks un control fino sobre cuán generoso es el mod.
 
@@ -18,12 +18,12 @@ Cada clave de abajo tiene además un **valor legado**: el comportamiento que se 
 
 <!-- page -->
 
-**Reparación.** El [Talismán de Reparación](es-Repair-Talisman) puede limitarse para que cobre EMC por cada punto de durabilidad que restaura, y se le puede indicar en qué contenedores y ranuras debe buscar.
+**Reparación.** El [Talismán de Reparación](es-Repair-Talisman) es gratis pero lento, mientras que el [Talismán de Reparación Avanzado](es-Advanced-Repair-Talisman) va a toda velocidad y cobra 4 EMC fijos por cada punto de durabilidad. Estas opciones controlan si se permite reparar y en qué contenedores y ranuras debe buscar.
 
 | Clave | Defecto | Rango | Qué hace | Legado |
 | --- | --- | --- | --- | --- |
-| `balance.repair.enabled` | `true` | sí/no | Permite que el Talismán de Reparación repare objetos. | sí |
-| `balance.repair.emcPerRepair` | `4` | `0`-`Long.MAX` | EMC cobrado por cada punto de durabilidad reparado; `0` es gratis. | `0` (gratis) |
+| `balance.repair.enabled` | `true` | sí/no | Permite que los Talismanes de Reparación reparen objetos. | sí |
+| `balance.repair.advancedConsumesEmc` | `true` | sí/no | El Talismán de Reparación Avanzado cobra 4 EMC fijos por punto; `off` lo hace gratis. | no (el básico siempre es gratis) |
 | `balance.repair.includeCurios` | `true` | sí/no | Repara también los objetos equipados en ranuras Curios/Regalia. | sí |
 | `balance.repair.includeAlchStorage` | `true` | sí/no | Repara también los objetos que hay dentro de bolsas y cofres alquímicos. | sí |
 
@@ -38,7 +38,7 @@ Cada clave de abajo tiene además un **valor legado**: el comportamiento que se 
 | `balance.autoSurvival.emcPerFeed` | `256` | `0`-`Long.MAX` | EMC cobrado por cada alimentación automática. | `64` |
 | `balance.autoSurvival.healAmount` | `1.0` | `0.0`-`20.0` | Vida restaurada por cada curación automática. | `2.0` |
 | `balance.autoSurvival.feedAmount` | `1` | `0`-`20` | Comida restaurada por cada alimentación automática. | `2` |
-| `balance.autoSurvival.requireCurio` | `true` | sí/no | Los objetos de supervivencia automática (y el Talismán de Reparación) solo funcionan desde una ranura Regalia. | no |
+| `balance.autoSurvival.requireCurio` | `true` | sí/no | Los objetos de supervivencia automática (y los Talismanes de Reparación) solo funcionan desde una ranura Regalia. | no |
 
 <!-- page -->
 

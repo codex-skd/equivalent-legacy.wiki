@@ -1,6 +1,6 @@
 # Pedestal de materia oscura
 
-> Aplica a Equivalent Legacy 1.1.0+ para Minecraft 1.21.1 (NeoForge).
+> Aplica a Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) y 0.0.0-beta.34+ (26.3) (NeoForge).
 
 El Pedestal de Materia Oscura ejecuta por ti el poder pasivo de un objeto, de forma automática, en un radio de 4 bloques. Ponle un anillo, un amuleto o una piedra, actívalo y seguirá funcionando sin que lo sujetes.
 
@@ -22,7 +22,8 @@ El Pedestal de Materia Oscura ejecuta por ti el poder pasivo de un objeto, de fo
 - El **Amuleto Evertide** inicia la lluvia y el **Amuleto Volcanita** la detiene.
 - La **Banda de la Diosa de la Cosecha** hace crecer y cosecha los cultivos.
 - El **Anillo de Ignición** prende fuego a los mobs; el **Anillo Zero** congela la zona y apaga los fuegos.
-- El **Talismán de Reparación** repara los objetos de los jugadores cercanos.
+- El **Talismán de Reparación** repara gratis los objetos de los jugadores cercanos, un punto cada 4 segundos por defecto.
+- El **Talismán de Reparación Avanzado** repara los objetos de los jugadores cercanos cada 2 segundos por defecto, cobrando a cada jugador 4 EMC por punto.
 - El **Vendaval Desgarrador de Swiftwolf** invoca rayos sobre los mobs.
 - La **Banda de Agujero Negro** y el **Anillo del Vacío** atraen los objetos soltados y los depositan en inventarios adyacentes.
 - La **Piedra de la Mente** absorbe los orbes de experiencia cercanos.

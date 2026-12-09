@@ -1,6 +1,6 @@
 # Presets listos para usar
 
-> Aplica a Equivalent Legacy 1.1.0+ para Minecraft 1.21.1 (NeoForge).
+> Aplica a Equivalent Legacy 1.4.0+ (Minecraft 1.21.1), 1.9.0+ (26.2), 0.0.0-beta.4+ (26.1.2) y 0.0.0-beta.34+ (26.3) (NeoForge).
 
 Aquí tienes dos configuraciones listas para copiar. Pega cada fragmento en el archivo correspondiente y reinicia el servidor o el mundo para que se lean los nuevos valores.
 
@@ -62,7 +62,7 @@ Aquí tienes dos configuraciones listas para copiar. Pega cada fragmento en el a
 	dimensionBlacklist = ["minecraft:the_nether", "minecraft:the_end"]
 
 [balance.repair]
-	emcPerRepair = 16
+	advancedConsumesEmc = true
 	includeCurios = false
 	includeAlchStorage = false
 
