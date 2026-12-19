@@ -27,6 +27,10 @@ Despite the name, an **Entropy Sink generates EMC**: it burns items with an EMC 
 - Burning an item also teaches it to the owner if they are online.
 - It never accepts EMC from pipes; it is a pure source.
 
+**Passing non-EMC items on:** if a vanilla hopper sits directly below the sink, items without EMC that arrive by automation (hoppers, pipes) are passed straight down into that hopper instead of being rejected. Items with EMC are still burned. With no hopper below, or if it is full, they are rejected as before. Manual insertion through the GUI is unchanged.
+
+**EMC Filter Hopper** (`equivalent_legacy:emc_hopper`, 26.1.2 only): works like a vanilla hopper with 5 slots, but only accepts items that have an EMC value, from any source, and pushes into any container. Recipe: a vanilla hopper surrounded by 8 Mobius Fuel.
+
 **Server settings:** generation is scaled by `balance.emc.generationMultiplier` and the efficiency floor by `balance.entropySinks.efficiencyFloor`.
 
 Items: equivalent_legacy:entropy_sink, equivalent_legacy:entropy_sink_dark, equivalent_legacy:entropy_sink_red

@@ -27,6 +27,10 @@ A pesar del nombre, un **Sumidero de Entropía genera EMC**: quema objetos con u
 - Quemar un objeto también se lo enseña a su dueño si está conectado.
 - Nunca acepta EMC de tuberías; es una fuente pura.
 
+**Paso de objetos sin EMC:** si justo debajo del sumidero hay una tolva vanilla, los objetos sin EMC que llegan por automatización (tolvas, tuberías) pasan directamente a esa tolva en vez de rechazarse. Los objetos con EMC se siguen quemando. Sin tolva debajo, o si está llena, se rechazan como antes. La inserción manual por la interfaz no cambia.
+
+**Tolva de filtrado EMC** (`equivalent_legacy:emc_hopper`, solo 26.1.2): funciona como una tolva vanilla con 5 ranuras, pero solo acepta objetos con valor de EMC, vengan de donde vengan, y empuja hacia cualquier contenedor. Receta: una tolva vanilla rodeada de 8 Combustible Mobius.
+
 **Ajustes del servidor:** la generación se escala con `balance.emc.generationMultiplier` y el mínimo de eficiencia con `balance.entropySinks.efficiencyFloor`.
 
 Items: equivalent_legacy:entropy_sink, equivalent_legacy:entropy_sink_dark, equivalent_legacy:entropy_sink_red
