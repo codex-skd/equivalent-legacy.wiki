@@ -1,6 +1,6 @@
 # Equivalent Legacy
 
-Equivalent Legacy brings classic Equivalent Exchange / ProjectE EMC gameplay to modern Minecraft. The in-game book "Alchemist's Codex", from the required Vellumli mod, contains the same guide.
+Equivalent Legacy brings classic Equivalent Exchange / ProjectE EMC gameplay to modern Minecraft. The in-game book "Alchemist's Codex", from the optional Vellumli mod, contains the same guide.
 
 Source: <https://github.com/codex-skd/equivalent-legacy>
 Issues: <https://github.com/codex-skd/equivalent-legacy/issues>

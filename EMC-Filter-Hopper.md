@@ -13,7 +13,7 @@ Items without EMC are rejected on every insertion path: hoppers, pipes, dispense
 **Uses**
 
 - Above a chest that should only store EMC items.
-- Under an [Entropy Sink](Entropy-Sinks): items without EMC pass through the sink into a vanilla hopper placed directly below it, while items with EMC are burned.
+- Pointing into an [Entropy Sink](Entropy-Sinks), to feed it only with EMC items. Do not place it below the sink to collect items without EMC: that only works with a vanilla hopper.
 
 Items: equivalent_legacy:emc_hopper
 

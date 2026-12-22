@@ -1,6 +1,6 @@
 # Equivalent Legacy
 
-Equivalent Legacy trae a Minecraft moderno el sistema de EMC clásico de Equivalent Exchange / ProjectE. El libro del juego "Códice del Alquimista", del mod obligatorio Vellumli, contiene esta misma guía.
+Equivalent Legacy trae a Minecraft moderno el sistema de EMC clásico de Equivalent Exchange / ProjectE. El libro del juego "Códice del Alquimista", del mod opcional Vellumli, contiene esta misma guía.
 
 Fuente: <https://github.com/codex-skd/equivalent-legacy>
 Incidencias: <https://github.com/codex-skd/equivalent-legacy/issues>
