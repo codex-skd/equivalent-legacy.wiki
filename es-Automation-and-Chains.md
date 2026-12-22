@@ -1,6 +1,6 @@
 # Automatización y cadenas
 
-> Aplica a Equivalent Legacy 1.1.0+ para Minecraft 1.21.1 (NeoForge).
+> Aplica a Equivalent Legacy 1.21.1 (1.5.0), 26.1.2 (0.0.0-beta.12), 26.2 (1.10.0) y 26.3 (0.0.0-beta.39). En 1.21.1 el mod de tooltip opcional es WTHIT en lugar de Jade.
 
 Una vez que tienes unas cuantas máquinas de EMC, el truco está en encadenarlas para que el EMC fluya solo. Estos son los patrones que funcionan en esta versión.
 
@@ -31,7 +31,17 @@ Los relés nunca se pasan EMC entre sí, así que pon siempre un colector o un c
 
 **Sumideros de entropía**
 
-- Un [Sumidero de entropía](es-Entropy-Sinks) convierte los objetos sobrantes en EMC, así que una granja que produce más de lo que necesitas puede alimentar la misma red.
+- Un [Sumidero de entropía](es-Entropy-Sinks) convierte los objetos sobrantes en EMC, así que una granja que produce más de lo que necesitas puede alimentar la misma red: mantenlo abastecido con una tolva o con el inyector de objetos de cualquier otro mod. Si llegan objetos sin EMC, pon una tolva vanilla justo debajo y pasarán de largo; una [Tolva de filtrado EMC](es-EMC-Filter-Hopper) antes del sumidero evita que lleguen.
+- **Sumidero a relé:** el sumidero solo empuja EMC a bloques contiguos, así que si no puede tocar el relé, únelos con [Tuberías de EMC](es-EMC-Pipe).
+
+**Condensadores estelares**
+
+- Un [Condensador estelar](es-Stellar-Condenser) solo emite EMC a sus vecinos: llévalo a un relé con [Tuberías de EMC](es-EMC-Pipe) y toda la red comparte los ingresos.
+
+**Tuberías de EMC y Llave de EMC**
+
+- Las tuberías amplían tu alcance donde los bloques no pueden tocarse: una línea de [Tuberías de EMC](es-EMC-Pipe) lleva el EMC a través del hueco entre máquinas.
+- Con la [Llave de EMC](es-EMC-Wrench) pon una cara en Entrada, Salida o Desactivada para decidir qué lado alimenta una cadena, cuál entrega y mantener una rama aislada de una máquina a la que no quieres alimentar.
 
 **Consejos**
 

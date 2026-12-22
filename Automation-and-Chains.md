@@ -1,6 +1,6 @@
 # Automation & Chains
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.21.1 (1.5.0), 26.1.2 (0.0.0-beta.12), 26.2 (1.10.0) and 26.3 (0.0.0-beta.39). On 1.21.1 the optional tooltip mod is WTHIT instead of Jade.
 
 Once you have a few EMC machines, the trick is to chain them so EMC flows by itself. Here are the patterns that work in this version.
 
@@ -31,7 +31,17 @@ Relays never pass EMC to each other, so always put a collector or a consumer bet
 
 **Entropy Sinks**
 
-- An [Entropy Sink](Entropy-Sinks) turns surplus items into EMC, so a farm that produces more than you need can feed the same network.
+- An [Entropy Sink](Entropy-Sinks) turns surplus items into EMC, so a farm that produces more than you need can feed the same network: keep it topped up with a hopper or any other mod's item injector. If non-EMC items arrive, put a vanilla hopper directly below it and they pass through; an [EMC Filter Hopper](EMC-Filter-Hopper) upstream keeps them out in the first place.
+- **Sink to Relay:** the sink only pushes EMC to adjacent blocks, so if it cannot touch the relay, join them with [EMC Pipes](EMC-Pipe).
+
+**Stellar Condensers**
+
+- A [Stellar Condenser](Stellar-Condenser) only emits EMC to its neighbours: route it to a relay with [EMC Pipes](EMC-Pipe) and the whole network shares the income.
+
+**EMC Pipes and the EMC Wrench**
+
+- Pipes extend your reach wherever blocks cannot touch: a line of [EMC Pipes](EMC-Pipe) carries EMC across the gap between machines.
+- With the [EMC Wrench](EMC-Wrench) set a face to Input, Output or Disabled to decide which side feeds a chain, which side delivers, and to keep a branch isolated from a machine you do not want to feed.
 
 **Tips**
 

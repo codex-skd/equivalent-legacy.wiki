@@ -1,12 +1,14 @@
 # Stellar Condenser
 
-> Applies to Equivalent Legacy 1.1.0+ for Minecraft 1.21.1 (NeoForge).
+> Applies to Equivalent Legacy 1.21.1 (1.5.0), 26.1.2 (0.0.0-beta.12), 26.2 (1.10.0) and 26.3 (0.0.0-beta.39). On 1.21.1 the optional tooltip mod is WTHIT instead of Jade.
 
 The Stellar Condenser is not an item condenser at all. It harvests the **death echo** of mobs: when something dies near it, its life force is turned into EMC for the player who placed it.
 
 **How to get it:** 4 glowstone, 4 Ender Eyes and 1 diamond block.
 
-**Using it:** place it near where mobs die, within a radius of **12 blocks**. The owner is set when you place the block, and only that player receives the EMC. If the owner is online the EMC is paid straight into their pool; if not, it waits inside the block until they return.
+**Using it:** place it near where mobs die, within a radius of **12 blocks**. The owner is set when you place the block, and only that player receives the EMC. If the owner is online the EMC is paid straight into their pool; if not, it waits inside the block until they return. It is mined with a pickaxe.
+
+**Reading it:** right-clicking opens an information-only menu with no item slots: the EMC bar, the owner, the capture radius and the EMC gained in the last minute compared with the per-minute soft cap. A redstone comparator next to it reads the stored EMC level, and Jade (WTHIT on 1.21.1), if installed, shows the stored EMC.
 
 <!-- page -->
 
@@ -16,7 +18,7 @@ The Stellar Condenser is not an item condenser at all. It harvests the **death e
 - Common mobs are worth less; the more dangerous the mob, the more it pays.
 - A single condenser claims each kill, so two overlapping ones do not double-dip.
 - There is a soft cap on how much non-boss EMC can be earned per minute, so mass mob farms give diminishing returns.
-- It only *outputs* EMC. It can feed relays or pipes next to it, but it will not accept EMC from them.
+- It only *outputs* EMC. It can feed relays or [EMC Pipes](EMC-Pipe) next to it, but it will not accept EMC from them.
 
 **Server settings:** generation is scaled by `balance.emc.generationMultiplier` and the per-minute cap by `balance.stellarCondenser.softCapPerMinute`.
 
